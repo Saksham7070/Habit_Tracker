@@ -1,8 +1,8 @@
 # ------------------------------------------------------------
-# reports.py  -  MODULE 5 (moderate)
+# reports.py  -  MODULE 5 
 # Turns the saved records into insights the user can understand.
 # (Activity 7: explain your results)
-# Owner: Member 5
+# Owner: Vaibhav Goyal S26CSEU0603
 # ------------------------------------------------------------
 
 import config
