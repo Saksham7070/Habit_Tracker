@@ -1,8 +1,8 @@
 # ------------------------------------------------------------
-# data_input.py  -  MODULE 3 (easy to moderate)
+# data_input.py  -  MODULE 3 
 # Asks the user for data and checks that it is valid.
 # (Activity 5: decisions with if / elif / else)
-# Owner: Member 3
+# Owner: Vedant Yadav
 # ------------------------------------------------------------
 
 import config
