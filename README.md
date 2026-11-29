@@ -133,7 +133,7 @@ Batch 18, Section 9, Bennett University
 | Name | Roll No. | GitHub username | Module |
 | --- | --- | --- | --- |
 | Divam Gulati (Team Leader) | S26CSEU0631 | DivamGulati | models.py |
-| Saksham Kumar Singh | S26CSEU0611 | saksham7070 | storage.py |
-| Vedant Yadav | S26CSEU0614 | amstro18 | data_input.py |
+| Saksham Kumar Singh | S26CSEU0611 | Saksham7070 | storage.py |
+| Vedant Yadav | S26CSEU0614 | Amstro18 | data_input.py |
 | Anurag | S26CSEU0633 | Anurag782 | config.py, main.py |
 | Vaibhav Goyal | S26CSEU0603 | vabzzzz | reports.py |
