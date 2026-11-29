@@ -1,8 +1,8 @@
 # ------------------------------------------------------------
-# models.py  -  MODULE 4 (moderate)
+# models.py  -  MODULE 4
 # The DailyRecord class, the scoring engine and the alert rules.
 # (Activity 6: objects and classes)
-# Owner: Member 4
+# Owner: Divam Gulati
 # ------------------------------------------------------------
 
 import config
